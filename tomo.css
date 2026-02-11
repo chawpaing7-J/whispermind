@@ -1,0 +1,344 @@
+:root {
+    --bg: #ffe6ef;
+    --accent: #ff6fb3;
+    --accent-2: #ffc7da;
+    --bubble: #ffeef6;
+    --ink: #222;
+}
+
+.theme-default {
+--bg: #ffe6ef;
+--accent: #ff6fb3;
+--accent-2: #ffc7da;
+--bubble: #ffeef6;
+--ink: #222;
+}
+.theme-blue {
+--bg: #e3f2ff;
+--accent: #5cb3ff;
+--accent-2: #a9d6ff;
+--bubble: #f3f9ff;
+--ink: #0f1c2e;
+}
+.theme-green {
+--bg: #e9f8ef;
+--accent: #6fcf97;
+--accent-2: #b9f3cf;
+--bubble: #f3fff8;
+--ink: #103019;
+}
+.theme-lavender {
+--bg: #f3e8ff;
+--accent: #b57bff;
+--accent-2: #d6b6ff;
+--bubble: #f8f0ff;
+--ink: #2a1b3d;
+}
+.theme-dark {
+--bg: #1b1b1b;
+--accent: #6e6e6e;
+--accent-2: #9a9a9a;
+--bubble: #2a2a2a;
+--ink: #fff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+}
+
+.wrap {
+    max-width: 900px;
+    margin: 26px auto;
+    padding: 12px
+}
+
+.hint {
+    opacity: .7;
+    font-size: 14px
+}
+
+h1 {
+    color: #ff4da6;
+    text-align: center;
+    margin: 0 0 12px;
+    font-size: 34px
+}
+
+.card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(255, 105, 180, .22);
+    padding: 14px
+}
+
+.join {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 8px 0 12px
+}
+
+.join input {
+    flex: 1;
+    min-width: 220px
+}
+
+input,
+button,
+select {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #ead2de;
+    outline: none;
+    font-size: 16px
+}
+
+input:focus,
+select:focus {
+    box-shadow: 0 0 0 3px rgba(255, 105, 180, .2)
+}
+
+button {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    cursor: pointer
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+
+.log {
+    height: 460px;
+    border: 1px solid #f2cfe0;
+    background: #fff7fb;
+    border-radius: 14px;
+    overflow: auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+.row {
+    display: flex
+}
+
+.bubble {
+    display: inline-block;
+    min-height: 44px;       /* 最低ラインだけ確保 */
+    height: auto;           /* 伸びる */
+    padding: 14px 20px;     /* モバイルでも収まりやすく */
+    border-radius: 12px;
+    background: var(--bubble);
+    word-break: break-word; /* 長い単語で折り返し */
+}
+.me {
+    justify-content: flex-end
+}
+
+.me .bubble {
+    background: var(--accent-2)
+}
+
+.you {
+    justify-content: flex-start
+}
+
+small {
+    opacity: 0.6;
+}
+
+
+.composer {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px
+}
+
+.composer input {
+    flex: 1
+}
+/* Customer CSS own write  */
+.meta{
+
+    font-size: xx-small;
+    
+}
+
+.me{
+    text-align: right;
+
+}
+
+
+
+/* ====== 友だち・終わりボタンのデザイン ====== */
+#friend, #end {
+  font-size: 14px;
+  padding: 6px 14px;         /* 小さく */
+  border-radius: 10px;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-left: 6px;  
+  margin-top: 10px;        /* 少し間隔 */
+}
+
+/* 友だちボタン：やわらかいグリーン */
+#friend {
+  background-color: #9ed5b0;
+}
+#friend:hover {
+  background-color: #7bc692;
+}
+
+/* 終わりボタン：落ち着いたピンク */
+#end {
+  background-color: #f28b9b;
+}
+#end:hover {
+  background-color: #e77386;
+}
+
+/* 無効状態（入室前など）をグレーで表示 */
+#friend:disabled, #end:disabled {
+  background-color: #d6c9cf;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+
+/* 🎮 ミニゲーム用バー */
+
+.game-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.game-bar button {
+  font-size: 14px;
+  padding: 6px 10px;
+}
+
+/* ==== メッセージ & リアクション表示 ==== */
+
+.msg {
+  position: relative;
+  margin-bottom: 8px;
+}
+
+/* メッセージのすぐ下に並ぶリアクション */
+.reaction-display {
+  font-size: 14px;
+  margin-top: 2px;
+  opacity: 0.9;
+}
+
+.me .reaction-display {
+  text-align: right;
+}
+
+.you .reaction-display {
+  text-align: left;
+}
+
+/* 上側に出るメインのリアクションバー（Teams風） */
+.reaction-menu {
+  position: absolute;
+  bottom: 100%;  /* 吹き出しの上に表示 */
+  left: 50%;
+  transform: translateX(-50%) translateY(-6px);
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.85);
+  display: none;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+.reaction-menu.show {
+  display: flex;
+}
+
+.reaction-menu button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 2px;
+  color: #fff;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.reaction-menu button:hover {
+  transform: scale(1.25);
+  filter: brightness(1.3);
+}
+
+/* 「＋」ボタンだけちょっと細く */
+.reaction-menu .more-btn {
+  font-size: 16px;
+}
+
+/* 追加リアクション用の小さなメニュー */
+.extra-reaction-menu {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-42px); /* メインバーの少し上に */
+  padding: 4px 6px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.9);
+  display: none;
+  flex-wrap: wrap;
+  gap: 4px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.35);
+  z-index: 11;
+}
+
+.extra-reaction-menu.show {
+  display: flex;
+}
+
+.extra-reaction-menu button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 2px;
+  color: #fff;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.extra-reaction-menu button:hover {
+  transform: scale(1.2);
+  filter: brightness(1.3);
+}
+
+/* 下側に付くリアクションの出現アニメ */
+.reacted {
+  margin-right: 4px;
+  animation: pop 0.25s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(0); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}

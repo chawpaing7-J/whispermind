@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WhisperMind Chat</title>
+    <link rel="stylesheet" href="tomo.css" />
+</head>
+
+<body class="theme-default">
+    <div class="wrap">
+        <h1>WhisperMind</h1>
+
+
+        <section class="card">
+            <div class="join">
+                <input id="me" placeholder="あなたの名前 (例: kiki)" />
+                <input id="room" placeholder="部屋ID（2人で同じ文字を入れる）" />
+                <button id="join">入室</button>
+            </div>
+
+            <div class="theme-box">
+               <label for="themeSelect">テーマ変更：</label>
+               <select id="themeSelect">
+               <option value="default">💖 ピンク</option>
+               <option value="blue">💙 クールブルー</option>
+               <option value="green">💚 ミントグリーン</option>
+               <option value="lavender">💜 ラベンダー</option>
+               <option value="dark">🖤 ダークモード</option>
+               </select>
+            </div>
+
+
+             
+      <div class="game-bar">
+        <span class="hint">🎮 ミニゲーム：</span>
+        <button id="quizStart" type="button">クイッククイズ</button>
+        <button id="compatButton" type="button">相性テスト</button>
+      </div>
+
+
+            <div id="log" class="log" aria-live="polite">
+                
+            </div>
+            
+
+  <button id="friend" disabled>友だち</button>
+  <button id="end" disabled>終わり</button>
+
+
+
+
+            <form class="composer" id="composer">
+                <input id="msg" placeholder="メッセージを入力" autocomplete="off" />
+                <button id="send">送信</button>
+            </form>
+        </section>
+    </div>
+
+
+    <script type="module" src="sava2.js"></script>
+    
+</body>
+
+</html>
